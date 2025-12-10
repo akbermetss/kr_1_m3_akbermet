@@ -1,0 +1,51 @@
+ body {
+      font-family: Arial, sans-serif;
+      padding: 30px;
+      background: #271A87;
+    }
+
+    .students-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    #searchInput {
+      width: 200px;
+      height: 35px;
+      font-size: 20px;
+      border-radius: 15px;
+      color: blue;
+    }
+    #searchBtn {
+      width: 200px;
+      height: 40px;
+      border-radius: 15px;
+      background-color: #FF6403;
+      color: #180F69;
+      font-size: 20px;
+      cursor: pointer;
+      margin-left: 30px;
+    }
+
+    .card {
+      width: 230px;
+      background: #FFD3B8;
+      /* font-size: 20px; */
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    .status {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .green { background: green; }
+    .red   { background: red; }
+
+    .search-box {
+      margin-bottom: 20px;
+    }
